@@ -145,11 +145,6 @@ def count_segments(segments):
     return words, chars, chars_ws, fareast
 
 
-def count_text(text, east_asian_hint=False):
-    """Convenience wrapper for counting a bare string."""
-    return count_segments([(text, east_asian_hint)])
-
-
 # --------------------------------------------------------------------------
 # XML traversal
 # --------------------------------------------------------------------------
